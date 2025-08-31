@@ -24,9 +24,11 @@ This can be useful for automated services, like sending automated emails and stu
 
 ## 💻 Usage
 
-To get started with Woocommerce-ACO, download the latest release from the [releases page]() and install it on your Wordpress site.
+To get started with Woocommerce-ACO, download the latest release from the [releases page](https://github.com/chrstph-gg/woocommerce-aco/releases/latest) and install it on your Wordpress site.
 
 Next, head to the settings page for Woocommerce-ACO under Settings and choose the products you want to enable auto-completing.
+
+![Settings page](https://i.imgur.com/1kIMsJh.png)
 
 That's it. Save the page and try it out.
 
